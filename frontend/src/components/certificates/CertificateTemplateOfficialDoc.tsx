@@ -56,7 +56,7 @@ function MetaBox({
       className="flex-1 min-w-0 border border-[#D8CFB6] bg-white"
       style={{ borderTopWidth: 3, borderTopColor: NAVY }}
     >
-      <div className="px-4 py-3">
+      <div className="px-4 py-3 text-center">
         <p className="text-[11px] font-bold text-neutral-900">{labelEn}</p>
         <p className="text-[11px] text-neutral-900 mt-0.5" dir="rtl">
           {labelAr}
@@ -268,13 +268,13 @@ export function CertificateTemplateOfficialDoc(props: CertificateViewProps) {
 
       <OfficialDetailGrid>
         <GridLabel>Client Name</GridLabel>
-        <GridValue>
-          <span dir={textDirectionForContent(clientEn)} className="font-semibold leading-snug">
+        <GridValue center>
+          <span dir={textDirectionForContent(clientEn)} className="font-semibold leading-snug text-center">
             {clientEn}
           </span>
         </GridValue>
-        <GridValue>
-          <span dir="rtl" className="font-arabic font-semibold leading-snug text-neutral-900">
+        <GridValue center>
+          <span dir="rtl" className="font-arabic font-semibold leading-snug text-neutral-900 text-center">
             {clientAr}
           </span>
         </GridValue>
